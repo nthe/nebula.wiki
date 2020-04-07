@@ -4,8 +4,5 @@
                 rel="noopener noreferrer"
                 class="donate"
             >
-                <p>
-                    MADE FOR YOU WITH ❤️, CONSIDER BUYING ME A &#x1F37A;
-
-                </p>
+                <p>MADE FOR YOU WITH ❤️, CONSIDER BUYING ME A &#x1F37A;</p>
             </a>
